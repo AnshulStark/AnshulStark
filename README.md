@@ -32,9 +32,9 @@
 > System check ............ ONLINE
 > Pilot     : Anshul
 > Class     : B.Tech, Mechanical Engineering
-> Base      : YOUR_COLLEGE, YOUR_CITY
-> Mission   : YOUR_CURRENT_GOAL
-> Upgrading : WHAT_YOU_ARE_LEARNING
+> Base      : Pillai University, Mumbai
+> Mission   : Learn Everything
+> Upgrading : Quantum Engineering
 > Reactor   : ████████░░ 80%
 ```
 
@@ -45,9 +45,9 @@
 |:--|:--|
 | ⚙️ Origin story | Diploma, then B.Tech via lateral entry |
 | 🏎️ Obsession | Automobiles and how they're engineered |
-| 💬 Ask me about | YOUR_FAVOURITE_TOPICS |
+| 💬 Ask me about | Whatever you want |
 | 🎯 Looking for | INTERNSHIPS / PROJECTS / COLLABORATIONS |
-| ⚡ Fun fact | YOUR_FUN_FACT |
+| ⚡ Fun fact | Siuuuuuuu |
 
 ## 🦾 The armory
 
@@ -68,9 +68,9 @@
 <!-- EDIT: project names, repo names, descriptions, tools -->
 | Mark | Project | What it does | Tools |
 |:--:|:--|:--|:--|
-| I | [PROJECT_ONE](https://github.com/YOUR_USERNAME/REPO_ONE) | SHORT_DESCRIPTION | TOOLS |
-| II | [PROJECT_TWO](https://github.com/YOUR_USERNAME/REPO_TWO) | SHORT_DESCRIPTION | TOOLS |
-| III | [PROJECT_THREE](https://github.com/YOUR_USERNAME/REPO_THREE) | SHORT_DESCRIPTION | TOOLS |
+| I | [Moon rover](https://github.com/YOUR_USERNAME/REPO_ONE) | SHORT_DESCRIPTION | TOOLS |
+| II | [RC Dodge Challenger SRT Demon 170](https://github.com/YOUR_USERNAME/REPO_TWO) | SHORT_DESCRIPTION | TOOLS |
+| III | [Jarvis](https://github.com/YOUR_USERNAME/REPO_THREE) | SHORT_DESCRIPTION | TOOLS |
 
 ## 🚀 Mission log
 
