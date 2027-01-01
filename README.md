@@ -14,7 +14,7 @@
 -->
 
 <!-- EDIT: banner name and subtitle (%20 = space) -->
-<img width="100%" alt="Anshul, Mechanical Engineering" src="https://capsule-render.vercel.app/api?type=waving&color=0:7A0000,50:B71C1C,100:FFC107&height=210&section=header&text=AnshulMhatre&fontSize=62&fontColor=FFF3C4&fontAlignY=36&desc=Mechanical%20Engineering%20%7C%20Mark%20I&descSize=20&descAlignY=58" />
+<img width="100%" alt="Anshul, Mechanical Engineering" src="https://capsule-render.vercel.app/api?type=waving&color=0:7A0000,50:B71C1C,100:FFC107&height=210&section=header&text=AnshulMhatre&fontSize=62&fontColor=FFF3C4&fontAlignY=36&desc=Mechanical%20Engineer%20%7C%20Mark%20I&descSize=20&descAlignY=58" />
 
 <div align="center">
 
@@ -30,7 +30,7 @@
 <!-- EDIT: replace the CAPITAL placeholders below -->
 ```text
 > System check ............ ONLINE
-> Pilot     : Anshul
+> Pilot     : Anshul Stark
 > Class     : B.Tech, Mechanical Engineering
 > Base      : Pillai University, Mumbai
 > Mission   : Learn Everything
@@ -68,9 +68,9 @@
 <!-- EDIT: project names, repo names, descriptions, tools -->
 | Mark | Project | What it does | Tools |
 |:--:|:--|:--|:--|
-| I | [Moon rover](https://github.com/YOUR_USERNAME/REPO_ONE) | SHORT_DESCRIPTION | TOOLS |
-| II | [RC Dodge Challenger SRT Demon 170](https://github.com/YOUR_USERNAME/REPO_TWO) | SHORT_DESCRIPTION | TOOLS |
-| III | [Jarvis](https://github.com/YOUR_USERNAME/REPO_THREE) | SHORT_DESCRIPTION | TOOLS |
+| I | [Moon rover](https://github.com/YOUR_USERNAME/REPO_ONE) | - | TOOLS |
+| II | [RC Dodge Challenger SRT Demon 170](https://github.com/YOUR_USERNAME/REPO_TWO) | - | TOOLS |
+| III | [Jarvis](https://github.com/YOUR_USERNAME/REPO_THREE) | - | TOOLS |
 
 ## 🚀 Mission log
 
